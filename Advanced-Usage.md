@@ -1,5 +1,5 @@
-# Advanced Usage
 
+***
 If you have no idea what are you doing just type
 ```
 ./osmedeus.py -t example.com
@@ -59,3 +59,4 @@ Osmedeus will run only theses module:
 ```
 ./osmedeus.py -m burp -t example.com --burp yourburpstate.xml
 ```
+***
