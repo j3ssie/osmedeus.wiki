@@ -10,6 +10,10 @@ Osmedeus will run only theses module:
 * Port Scanning 
 * ScreenShot the target
 
+Using `-T` option for list of targer from the file
+```
+./osmedeus.py -T list_of_domain.txt
+```
 
 # List all module 
 ```
