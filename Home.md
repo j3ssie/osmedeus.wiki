@@ -4,10 +4,20 @@ Automatic Reconnaisance and Scanning in Penetration Testing
 
 # Installation in detail
 
-## For Kali
+## For Kali Linux
 ```
 git clone https://github.com/j3ssie/Osmedeus
 cd Osmedeus
-chmod +x install.sh
 ./install.sh
 ```
+
+## For MacOS
+Install golang [official](https://golang.org/dl/) or using [homebrew](https://ahmadawais.com/install-go-lang-on-macos-with-homebrew/).
+Setup your GOPATH like in the install file and you're good to type
+```
+git clone https://github.com/j3ssie/Osmedeus
+cd Osmedeus
+./install.sh
+```
+
+
