@@ -6,9 +6,9 @@ If you have no idea what are you doing just type
 ```
 Osmedeus will run only theses module: 
 * Subdomain Scanning
-* Subdomain TakeOver Scanning
-* Port Scanning 
 * ScreenShot the target
+* Subdomain TakeOver Scanning
+* Port Scanning and Vulnerable Scan
 
 Using `-T` option for list of targer from the file
 ```
@@ -29,18 +29,25 @@ Using `-T` option for list of targer from the file
 ./osmedeus.py -m subdomain -t example.com
 ```
 
-
-### Screenshot the list of domain and do Port Scan on it
+### Screenshot the target
 ```
 ./osmedeus.py -m portscan -t example.com
 ```
 
+### Port Scan and Vulnerable Scan on the target
+```
+./osmedeus.py -m portscan -t example.com
+```
+
+### Vulnerable Scan on the target
+```
+./osmedeus.py -m vuln -t example.com
+```
 
 ### Doing directory search on the target 
 ```
 ./osmedeus.py -m dir -t example.com
 ```
-
 
 ### Doing brute force on the service result from scanning service
 ```
