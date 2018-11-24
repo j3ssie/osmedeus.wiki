@@ -8,17 +8,24 @@ This page gonna explain what exactly each module are doing
 Osmedeus will run these tools below 
 * **amass**
 * **subfinder**
-* **massdns** for brute force domain
+* **gobuster** for brute force domain
+* ~~**massdns** for brute force domain~~ 
 * Join the result and unique it
 
-# Screenshot and Port Scan
+# Screenshot
 ```
 ./osmedeus.py -m portscan -t example.com
 ```
 Osmedeus will run these tools below 
-* **aquatone** for screenshot the target
-* **Eyewithness** for screenshot the target
-* **masscan** for portscanning
+* **aquatone** for screenshot and footprinting the target
+* ~~**Eyewithness** for screenshot the target~~
+
+# Port Scan
+* **massdns ptr script**  for create ip from list of domain for masscan 
+* **masscan** for quick portscanning
+* **nmap** for more accurate result 
+* **vulners nmap script** for vulnerable scan based on version 
+* **nmap-bootstrap** for create beatify report
 
 # Doing directory search on the target 
 ```
@@ -57,3 +64,4 @@ Osmedeus will run these tools below
 * **linkfinder** for finding URL
 * **sqlmap** for scanning sqli in burp state
 * **SleuthQL** for detect sqli in burp state
+
