@@ -21,9 +21,21 @@ Osmedeus will run these tools below
 * ~~**Eyewithness** for screenshot the target~~
 
 # Port Scan
+```
+./osmedeus.py -m portscan -t example.com
+./osmedeus.py -m portscan -T list_target.txt
+```
 * **massdns ptr script**  for create ip from list of domain for masscan 
 * **masscan** for quick portscanning
 * **nmap** for more accurate result 
+* **vulners nmap script** for vulnerable scan based on version 
+* **nmap-bootstrap** for create beatify report
+
+# Vulnerable Scan
+```
+./osmedeus.py -m vuln -t example.com
+./osmedeus.py -m vuln -T list_target.txt
+```
 * **vulners nmap script** for vulnerable scan based on version 
 * **nmap-bootstrap** for create beatify report
 
