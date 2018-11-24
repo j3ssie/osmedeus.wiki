@@ -12,7 +12,7 @@ cd Osmedeus
 ```
 
 ## For *nix OS
-Install golang, nmap, masscan and you're good go run
+Check out default shell and package manager in the install and you will be fine
 ```
 git clone https://github.com/j3ssie/Osmedeus
 cd Osmedeus
