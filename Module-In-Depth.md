@@ -14,11 +14,31 @@ Osmedeus will run these tools below
 
 # Screenshot
 ```
-./osmedeus.py -m portscan -t example.com
+./osmedeus.py -m screenshot -t example.com
 ```
 Osmedeus will run these tools below 
 * **aquatone** for screenshot and footprinting the target
 * ~~**Eyewithness** for screenshot the target~~
+
+# Git repo scanning
+Scanning the repo for sensitive data.
+```
+./osmedeus.py -m git --git https://github.com/whatever/repo
+```
+Osmedeus will run these tools below 
+* **truffleHog** for scanning repo
+* **gitrob** for scanning entire repo of that account
+
+_Make sure you already run this `export GITROB_ACCESS_TOKEN=deadbeefdeadbeefdeadbeefdeadbeefdeadbeef`_
+
+# IPSpace
+```
+./osmedeus.py -m ip whatever_company
+```
+Discover IP Address of the target from a great resource without register or any API key [Details](https://github.com/j3ssie/IPOsint)
+
+# CorsScan and SSL Scan
+It's all in the name 
 
 # Port Scan
 ```
@@ -58,14 +78,6 @@ Osmedeus will run these tools below
 * **brutespray** for brute-force common password on the service
 
 *Note that if run these module directly it will scan the target from beginning*
-
-# Git repo scanning
-Scanning the repo for sensitive data.
-```
-./osmedeus.py -m git --git https://github.com/whatever/repo
-```
-Osmedeus will run these tools below 
-**truffleHog** for scanning repo
 
 # Scanning with Burp State file
 Doing some stuff like link finding, SQL Injection scan from your burp state file.
