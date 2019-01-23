@@ -4,22 +4,31 @@ If you have no idea what are you doing just type
 ```
 ./osmedeus.py -t example.com
 ```
-Osmedeus will run only theses module: 
+Osmedeus will run as a quick speed: 
 * Subdomain Scanning
 * ScreenShot the target
 * Subdomain TakeOver Scanning
+* Scanning for CorsScan
+* Discovery IP space
+* SSL Scan
 * Port Scanning and Vulnerable Scan
 
-Using `-T` option for list of targer from the file
+Using `-T` option for a list of target from the file
 ```
 ./osmedeus.py -T list_of_domain.txt
 ```
+
+Running with slow speed == more results (not recommended unless you don't care about time)
+
+```
+./osmedeus.py -t example.com --slow
+```
+
 
 # List all module 
 ```
 ./osmedeus.py -M
 ```
-
 
 # Using specific module
 
