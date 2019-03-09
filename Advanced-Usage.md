@@ -24,6 +24,25 @@ Running with slow speed == more results (not recommended unless you don't care a
 ./osmedeus.py -t example.com --slow
 ```
 
+## Custom routine
+You can even custom your routine and speed for specific modules. For example HeadersScan module only works on **slow** speed but you don't want slow the entire tool down just simply modify the `core/routine.py` file.
+
+```
+...
+def normal(options):
+    ...
+
+    #Change the speed to slow for the next module
+    options['SPEED'] == 'slow'
+
+    ###Headers Scan
+    headers.HeadersScan(options)
+
+    #Change the speed to quick for the next module
+    options['SPEED'] == 'quick'
+
+    ...
+```
 
 # List all module 
 ```
