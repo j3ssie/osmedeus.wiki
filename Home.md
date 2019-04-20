@@ -8,4 +8,4 @@ Fully automated offensive security tool for reconnaissance and vulnerability sca
 
 * #### REST API in [detail](https://github.com/j3ssie/Osmedeus/wiki/REST-API).
 
-* #### _[Optional] _Config Slack [notification](https://github.com/j3ssie/Osmedeus/wiki/Slack-Config).
+* #### [_Optional_] Config Slack [notification](https://github.com/j3ssie/Osmedeus/wiki/Slack-Config).
