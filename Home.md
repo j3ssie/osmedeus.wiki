@@ -1,34 +1,9 @@
 Osmedeus
 ============
-Automatic Reconnaisance and Scanning in Penetration Testing
+Fully automated offensive security tool for reconnaissance and vulnerability scanning
 
-# Installation in detail
+#### How does it work in [detail](https://github.com/j3ssie/Osmedeus/wiki/Installation)
 
-## For Kali Linux
-```
-git clone https://github.com/j3ssie/Osmedeus
-cd Osmedeus
-./install.sh
-```
+#### Installation in [detail](https://github.com/j3ssie/Osmedeus/wiki/Installation)
 
-## For *nix OS
-Check out default shell and package manager in the install and you will be fine
-```
-git clone https://github.com/j3ssie/Osmedeus
-cd Osmedeus
-./install.sh
-```
-
-
-## For MacOS
-Install golang [officially](https://golang.org/dl/) or use [homebrew](https://ahmadawais.com/install-go-lang-on-macos-with-homebrew/) and nmap, masscan.
-
-Setup your `GOPATH` like in the install file and you're good to run. Most of those tools work fine on MacOS but to install massdns you gonna need to change options to install it from `make` to `make nolinux` in install.sh.
-
-```
-git clone https://github.com/j3ssie/Osmedeus
-cd Osmedeus
-./install.sh
-```
-
-
+#### [Optional] Config Slack [notification](https://github.com/j3ssie/Osmedeus/wiki/Slack-Config).
