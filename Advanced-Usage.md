@@ -57,24 +57,21 @@ def normal(options):
 ./osmedeus.py -m subdomain -t example.com
 ```
 
-### Screenshot the target
-```
-./osmedeus.py -m portscan -t example.com
-```
+
 
 ### Port Scan and Vulnerable Scan on the target
 ```
-./osmedeus.py -m portscan -t example.com
+./osmedeus.py -m portscan -t result_folder_name -i hosts_file.txt
 ```
 
 ### Vulnerable Scan on the target
 ```
-./osmedeus.py -m vuln -t example.com
+./osmedeus.py -m vuln -t result_folder_name -i hosts_file.txt
 ```
 
 ### Doing directory search on the target 
 ```
-./osmedeus.py -m dir -t example.com
+./osmedeus.py -m dir -t result_folder_name -i hosts_file.txt
 ```
 
 ### Doing brute force on the service result from scanning service
@@ -84,11 +81,5 @@ def normal(options):
 
 ### Git repo scanning
 ```
-./osmedeus.py -m git --git https://github.com/whatever/repo
-```
-
-
-### Doing some stuff with Burp State file
-```
-./osmedeus.py -m burp -t example.com --burp yourburpstate.xml
+./osmedeus.py -m git -t https://github.com/whatever/repo
 ```
