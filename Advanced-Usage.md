@@ -69,6 +69,8 @@ def normal(options):
 
 
 ### Port Scan and Vulnerable Scan on the target
+_**Note: `-t result_folder_name` option in this case just create a folder under workspaces folder to store the output real input in this case is `-i hosts_file.txt` option.**_
+
 ```
 ./osmedeus.py -m portscan -t result_folder_name -i hosts_file.txt
 ```
