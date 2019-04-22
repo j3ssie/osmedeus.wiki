@@ -5,20 +5,28 @@ If you have no idea what are you doing just type
 ./osmedeus.py -t example.com
 ```
 Osmedeus will run as a quick speed: 
-* Subdomain Scanning
-* ScreenShot the target
-* Subdomain TakeOver Scanning
-* Scanning for CorsScan
-* Discovery IP space
-* SSL Scan
-* Port Scanning and Vulnerable Scan
+* Subdomain Scanning.
+* ScreenShot the target.
+* Subdomain TakeOver Scanning.
+* Technology Detection.
+* Scanning for CorsScan.
+* Discovery IP space.
+* SSL Scan.
+* Port Scanning.
+* Directory search.
+* Vulnerable Scan.
 
 Using `-T` option for a list of target from the file
 ```
 ./osmedeus.py -T list_of_domain.txt
 ```
 
-Running with slow speed == more results (not recommended unless you don't care about time)
+## Continuous Scan
+By default, Osmedeus will automatically detect which command was done and reduce time to run on the same target. If you really wanna run it again just delete the old workspace folder, using `-w new_workspace_folder name` or simply by using `-f` options to force rerun anything.
+
+## Profile Scan
+By default, Osmedeus will run routine as quick speed but you can specific more on `core/rest/storages/commands.json`.
+Running with slow speed **==** more results (not recommended unless you don't care about time)
 
 ```
 ./osmedeus.py -t example.com --slow
@@ -51,12 +59,13 @@ def normal(options):
 
 # Using specific module
 
+**_Tips: You can even specify more module in once time for example `-m "portscan, dir"` will run Port Scan and directory search._**
+
 ### Scanning subdomain and Subdomain TakeOver
 
 ```
 ./osmedeus.py -m subdomain -t example.com
 ```
-
 
 
 ### Port Scan and Vulnerable Scan on the target
