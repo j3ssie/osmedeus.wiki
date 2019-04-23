@@ -2,6 +2,12 @@ Osmedeus
 ============
 Fully automated offensive security tool for reconnaissance and vulnerability scanning
 
+![Architecture](https://raw.githubusercontent.com/j3ssie/Osmedeus/master/imgs/Osmedeus-architecture.png)
+
+_Awesome artworks by [Freepik](http://freepik.com) and [Smashicons](https://smashicons.com/) at [flaticon.com](http://flaticon.com)_
+
+***
+
 * #### How does it work in [detail](https://github.com/j3ssie/Osmedeus/wiki/How-does-it-work).
 
 * #### Installation in [detail](https://github.com/j3ssie/Osmedeus/wiki/Installation).
