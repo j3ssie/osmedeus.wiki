@@ -35,6 +35,8 @@ Connection: close
     "password": "your_password"
 }
 ```
+By default, the configuration file will auto-generated to `core/config.conf` and you will found the password in this file.
+
 If credentials is correct you gonna get an access token. From here append `Authorization: Bearer your_access_token` to request headers to reach all other endpoints.
 
 ----
