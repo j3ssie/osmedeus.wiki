@@ -65,7 +65,7 @@ If credentials is correct you gonna get an access token. From here append `Autho
 ### Security concern
 **_Protips_**: you can access the UI or even the API safe by using ssh forwarding using this command (make sure you're enable `GatewayPorts yes` in your `/etc/ssh/sshd_config`)
 ```
-ssh -R 5000:localhost:5000 root@your_remote_server
+ssh -L 5000:localhost:5000 root@your_remote_server
 ```
 
 Because this API allows executing command on your server so `@local_only` and `@jwt_required` decorators on core endpoints are really important.
