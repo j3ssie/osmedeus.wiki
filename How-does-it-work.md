@@ -24,7 +24,7 @@ and run Osmedeus with --client options
 ### Flask API server
 Require `flask flask_restful flask_jwt flask_cors flask_jwt_extended` to run so make sure you installed those libraries before run 
 
-`python3 core/app.py run` 
+`python3 core/app.py` 
 
 Check out REST-API for all [endpoints](https://github.com/j3ssie/Osmedeus/wiki/REST-API).
 
