@@ -14,4 +14,4 @@
 1. [**API Details**](https://github.com/j3ssie/Osmedeus/wiki/REST-API)
 
 # Web UI
-1. [**How to access Access**](https://github.com/j3ssie/Osmedeus/wiki/Web-UI)
+1. [**How to Access**](https://github.com/j3ssie/Osmedeus/wiki/Web-UI)
