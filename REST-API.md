@@ -12,6 +12,8 @@ Connection: close
 {
     "options": {
         ...
+        "WORKSPACES": "/tmp/",
+        ...
         "USERNAME": "Osmedeus",
         "PASSWORD": "whatever",
         ...
@@ -24,7 +26,7 @@ Don't worry this request above only can send from localhost and the password gon
 
 #### Get the JWT token
 ```
-POST /api/config HTTP/1.1
+POST /api/auth HTTP/1.1
 Content-Type: application/json
 User-Agent: Osmedeus v1.2
 Host: 127.0.0.1:5000
