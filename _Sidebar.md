@@ -1,10 +1,11 @@
 # Overview
 [**Home**](https://github.com/j3ssie/Osmedeus/wiki)
 
-# Architecture
-1. [**Installation**](https://github.com/j3ssie/Osmedeus/wiki/Installation)
-2. [**Architecture**](https://github.com/j3ssie/Osmedeus/wiki/How-does-it-work)
-3. [**_[Optional]_ Slack Config**](https://github.com/j3ssie/Osmedeus/wiki/Slack-Config)
+# Architecture and Installation
+1. [**Architecture**](https://github.com/j3ssie/Osmedeus/wiki/How-does-it-work)
+2. [**Installation**](https://github.com/j3ssie/Osmedeus/wiki/Installation)
+3. [**Using Docker**](https://github.com/j3ssie/Osmedeus/wiki/Using-Docker)
+4. [**_[Optional]_ Slack Config**](https://github.com/j3ssie/Osmedeus/wiki/Slack-Config)
 
 # Advanced Usage
 1. [**Advanced Usage**](https://github.com/j3ssie/Osmedeus/wiki/Advanced-Usage)
