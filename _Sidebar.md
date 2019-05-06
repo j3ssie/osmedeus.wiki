@@ -1,7 +1,6 @@
 # Overview
-[**Home**](https://github.com/j3ssie/Osmedeus/wiki)
-
-[**Common Issues**](https://github.com/j3ssie/Osmedeus/wiki/Common-Issues)
+* [**Home**](https://github.com/j3ssie/Osmedeus/wiki)
+* [**Common Issues**](https://github.com/j3ssie/Osmedeus/wiki/Common-Issues)
 
 # Architecture and Installation
 1. [**Architecture**](https://github.com/j3ssie/Osmedeus/wiki/How-does-it-work)
@@ -12,10 +11,12 @@
  
 # Advanced Usage
 1. [**Advanced Usage**](https://github.com/j3ssie/Osmedeus/wiki/Advanced-Usage)
-2. [**Module-In-Depth**](https://github.com/j3ssie/Osmedeus/wiki/Module-In-Depth)
+2. [**Continuous Scan**](https://github.com/j3ssie/Osmedeus/wiki/Continuous-Scan)
+3. [**Module-In-Depth**](https://github.com/j3ssie/Osmedeus/wiki/Module-In-Depth)
 
 # REST-API
 1. [**API Details**](https://github.com/j3ssie/Osmedeus/wiki/REST-API)
 
 # Web UI
 1. [**How to Access**](https://github.com/j3ssie/Osmedeus/wiki/Web-UI)
+2. [**Features**](https://github.com/j3ssie/Osmedeus/wiki/Web-UI-features)
