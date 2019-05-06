@@ -13,3 +13,8 @@ then manually verify that by run the Flask API indepenently.
 ```
 python3 core/app.py
 ```
+---
+
+### For running Error
+
+Osmedeus support Continuous scan so you just have to Ctrl+C and run exactly your previous command it's gonna resume the scan.
