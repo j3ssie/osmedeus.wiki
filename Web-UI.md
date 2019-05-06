@@ -1,4 +1,7 @@
 ## Web UI
+**Note that we're using self-signed certificate so make sure you trust that.**
+
+![CA Warning](https://user-images.githubusercontent.com/23289085/57205773-144b7d00-6feb-11e9-83db-af9fe55a575b.png)
 
 ![Web UI](https://user-images.githubusercontent.com/23289085/57205740-da7a7680-6fea-11e9-8420-610f6949e141.png)
 
