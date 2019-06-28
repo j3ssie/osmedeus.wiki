@@ -11,7 +11,7 @@
  
 # Advanced Usage
 1. [**Advanced Usage**](https://github.com/j3ssie/Osmedeus/wiki/Advanced-Usage)
-2. [**Direct Mode**]((https://github.com/j3ssie/Osmedeus/wiki/Direct-Mode)
+2. [**Direct Mode**](https://github.com/j3ssie/Osmedeus/wiki/Direct-Mode)
 3. [**Continuous Scan**](https://github.com/j3ssie/Osmedeus/wiki/Continuous-Scan)
 4. [**Module-In-Depth**](https://github.com/j3ssie/Osmedeus/wiki/Module-In-Depth)
 
