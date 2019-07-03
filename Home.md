@@ -8,6 +8,8 @@ _Awesome artworks by [Freepik](http://freepik.com) and [Smashicons](https://smas
 
 ***
 
+* #### [Demo](https://www.youtube.com/watch?v=kZ-uMC7c5OY&list=PLqpLl_iGMLnA6vbi1ZM-HmWLuedIP2PJl).
+
 * #### How does it work in [detail](https://github.com/j3ssie/Osmedeus/wiki/How-does-it-work).
 
 * #### Installation in [detail](https://github.com/j3ssie/Osmedeus/wiki/Installation).
